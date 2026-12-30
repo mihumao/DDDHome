@@ -19,3 +19,4 @@ environment:
   ADDON_INGRESS: "1"
 options: {}
 schema: {}
+image: ghcr.io/mihumao/3dhome-{arch}
